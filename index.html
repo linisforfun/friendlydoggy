@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="怡萱的療癒小屋">
-  <title>怡萱的星光小狗療癒小屋</title>
+  <meta name="apple-mobile-web-app-title" content="怡萱與BooBoo">
+  <title>怡萱與 BooBoo 的星光療癒小屋</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+KR:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -56,19 +56,14 @@
       75% { transform: scale(1.03); opacity: 1; }
       100% { transform: scale(1); opacity: 1; }
     }
-    @keyframes twinkleStar {
-      0%, 100% { opacity: 0.25; transform: scale(0.8); }
-      50% { opacity: 0.95; transform: scale(1.2); }
-    }
 
     .animate-breathe { animation: breatheSoft 2.8s ease-in-out infinite; }
-    .animate-tail { animation: tailWag 0.55s ease-in-out infinite; transform-origin: 24px 82px; }
+    .animate-tail { animation: tailWag 0.55s ease-in-out infinite; transform-origin: 26px 76px; }
     .animate-dog-hop { animation: dogHappyHop 0.55s ease-out; }
     .animate-dog-run { animation: dogRunBounce 0.32s ease-in-out infinite; }
     .animate-sway { animation: lightstickSway 2.4s ease-in-out infinite; }
     .animate-shred { animation: shredDissolve 0.85s ease-in forwards; }
     .animate-pop { animation: popIn 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards; }
-    .animate-twinkle { animation: twinkleStar 3s ease-in-out infinite; }
 
     /* 玻璃擬態深色療癒卡片 */
     .glass-card {
@@ -92,12 +87,12 @@
   <header class="bg-indigo-950/75 backdrop-blur-md sticky top-0 z-30 border-b border-indigo-400/25 shadow-lg">
     <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
       <div class="flex items-center gap-2.5">
-        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-amber-300 to-pink-400 flex items-center justify-center text-2xl shadow-md">
-          🐶
+        <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center text-2xl shadow-md">
+          🐕
         </div>
         <div>
-          <h1 class="text-base sm:text-lg font-black text-white tracking-wide">怡萱的星光小狗療癒小屋</h1>
-          <p class="text-[11px] text-indigo-200/80 font-medium">괜찮아, 妳不用急著變好，我在這裡陪妳 ✨</p>
+          <h1 class="text-base sm:text-lg font-black text-white tracking-wide">怡萱與 BooBoo 的星光療癒小屋</h1>
+          <p class="text-[11px] text-indigo-200/80 font-medium">괜찮아, 妳不用急著變好，BooBoo 在這裡陪妳 ✨</p>
         </div>
       </div>
 
@@ -106,10 +101,10 @@
       </button>
     </div>
 
-    <!-- 三大無壓力療癒分頁（已依要求移除第四個分頁） -->
+    <!-- 三大無壓力療癒分頁 -->
     <nav class="max-w-3xl mx-auto px-3 pb-2.5 grid grid-cols-3 gap-2">
       <button onclick="switchTab('puppy')" id="tab-puppy" class="py-2 px-2 rounded-2xl font-black text-xs sm:text-sm flex items-center justify-center gap-1.5 bg-gradient-to-r from-pink-500 to-purple-500 text-white shadow-md transition">
-        <span>🐾</span><span>小狗樹洞</span>
+        <span>🐾</span><span>BooBoo 樹洞</span>
       </button>
       <button onclick="switchTab('ocean')" id="tab-ocean" class="py-2 px-2 rounded-2xl font-black text-xs sm:text-sm flex items-center justify-center gap-1.5 bg-white/10 text-indigo-100 hover:bg-white/20 transition">
         <span>🌌</span><span>星光應援燈海</span>
@@ -123,15 +118,15 @@
   <!-- ==================== 主內容區 ==================== -->
   <main class="flex-1 max-w-3xl w-full mx-auto p-3.5 sm:p-5 space-y-4">
 
-    <!-- ==================== 1. 小狗樹洞與情緒卸貨區 ==================== -->
+    <!-- ==================== 1. BooBoo 樹洞與情緒卸貨區 ==================== -->
     <section id="view-puppy" class="space-y-4">
 
-      <!-- 專屬毛茸茸小黑狗＋全橫向海邊沙灘奔跑舞台 -->
+      <!-- 專屬毛茸茸赤柴 BooBoo＋全橫向海邊沙灘奔跑舞台 -->
       <div id="puppy-meadow-card" class="glass-card rounded-3xl overflow-hidden shadow-xl">
         <!-- 頂部互動按鈕列 -->
         <div class="p-3.5 sm:px-5 sm:pt-4 pb-2.5 flex flex-wrap items-center justify-between gap-2">
           <div class="inline-flex items-center gap-1.5 bg-amber-300/20 border border-amber-300/40 text-amber-200 text-xs font-bold px-3 py-1 rounded-full">
-            <span>🐕‍🦺</span><span>怡萱的專屬守護小黑狗（點沙灘任何地方叫我跑過去！）</span>
+            <span>🐕</span><span>怡萱的專屬守護柴柴 BooBoo（點沙灘任何地方叫我跑過去！）</span>
           </div>
           <div class="flex items-center gap-1.5">
             <button onclick="petPuppy()" class="btn-soft bg-pink-500/30 hover:bg-pink-500/45 border border-pink-300/40 text-pink-100 text-xs font-black px-3 py-1.5 rounded-xl">
@@ -143,7 +138,7 @@
           </div>
         </div>
 
-        <!-- 整個橫向無邊界陽光海邊沙灘畫布（小黑狗在整片橫向沙灘自由奔跑互動！） -->
+        <!-- 整個橫向無邊界陽光海邊沙灘畫布（BooBoo 在整片橫向沙灘自由奔跑互動！） -->
         <div id="puppy-meadow-stage" onclick="callPuppyToSpot(event)" class="relative w-full h-52 sm:h-60 border-y-2 border-sky-300/60 overflow-hidden cursor-pointer select-none shadow-inner" style="background: linear-gradient(180deg, #38bdf8 0%, #7dd3fc 34%, #0284c7 35%, #38bdf8 52%, #fef08a 53%, #fde047 100%);">
           <!-- 太陽、白雲、海鷗與白色浪花裝飾 -->
           <div class="absolute top-2.5 right-4 text-3xl sm:text-4xl pointer-events-none select-none">☀️</div>
@@ -159,84 +154,86 @@
           <div class="absolute bottom-2 right-5 text-lg pointer-events-none select-none">🐚</div>
           <div class="absolute bottom-3 right-14 text-base pointer-events-none select-none">🦀</div>
 
-          <!-- 奔跑中的立耳台灣小黑狗 -->
+          <!-- 奔跑中的可愛赤柴 BooBoo -->
           <div id="running-black-dog" onclick="event.stopPropagation(); petPuppy();" class="absolute w-24 h-24 sm:w-28 sm:h-28 -ml-12 -mt-12 cursor-pointer flex flex-col items-center z-10" style="left: 50%; top: 72%;">
             <div id="puppy-sprite" class="w-full h-full animate-dog-run">
-              <!-- 超萌立耳小黑土狗 SVG (尖尖三角立耳＋經典四眼眉點＋捲捲尾) -->
+              <!-- 超萌赤柴 BooBoo SVG (金橘色毛皮＋蓬鬆雪白臉頰與胸毛＋捲捲柴犬尾) -->
               <svg viewBox="0 0 140 130" class="w-full h-full drop-shadow-xl overflow-visible">
-                <!-- 向上捲起搖擺的台灣土狗鐮刀尾 -->
-                <path class="animate-tail" d="M36 74 Q14 54 22 36 Q31 44 40 68 Z" fill="#18181b" stroke="#09090b" stroke-width="2.5" stroke-linejoin="round"/>
+                <!-- 蓬鬆捲起的柴犬甜甜圈尾巴 -->
+                <path class="animate-tail" d="M36 74 C16 64 14 40 30 38 C42 36 44 54 34 62 C28 66 26 56 32 52" fill="#e67e22" stroke="#9a3412" stroke-width="2.5" stroke-linecap="round"/>
 
-                <!-- 矯健奔跑的小黑腿（帶可愛淺棕小襪子爪子） -->
+                <!-- 矯健奔跑的小柴腿（帶雪白小襪子爪子） -->
                 <g>
-                  <ellipse cx="46" cy="103" rx="7" ry="13" transform="rotate(24 46 103)" fill="#09090b"/>
-                  <ellipse cx="42" cy="113" rx="5" ry="3.5" fill="#d97706"/>
+                  <ellipse cx="46" cy="103" rx="7" ry="13" transform="rotate(24 46 103)" fill="#d97706"/>
+                  <ellipse cx="42" cy="113" rx="5.5" ry="3.8" fill="#ffffff"/>
                 </g>
                 <g>
-                  <ellipse cx="62" cy="105" rx="7" ry="13" transform="rotate(-16 62 105)" fill="#18181b"/>
-                  <ellipse cx="64" cy="115" rx="5" ry="3.5" fill="#d97706"/>
+                  <ellipse cx="62" cy="105" rx="7" ry="13" transform="rotate(-16 62 105)" fill="#e67e22"/>
+                  <ellipse cx="64" cy="115" rx="5.5" ry="3.8" fill="#ffffff"/>
                 </g>
                 <g>
-                  <ellipse cx="86" cy="105" rx="7" ry="13" transform="rotate(20 86 105)" fill="#09090b"/>
-                  <ellipse cx="83" cy="115" rx="5" ry="3.5" fill="#d97706"/>
+                  <ellipse cx="86" cy="105" rx="7" ry="13" transform="rotate(20 86 105)" fill="#d97706"/>
+                  <ellipse cx="83" cy="115" rx="5.5" ry="3.8" fill="#ffffff"/>
                 </g>
                 <g>
-                  <ellipse cx="100" cy="102" rx="7" ry="13" transform="rotate(-24 100 102)" fill="#18181b"/>
-                  <ellipse cx="104" cy="112" rx="5" ry="3.5" fill="#d97706"/>
+                  <ellipse cx="100" cy="102" rx="7" ry="13" transform="rotate(-24 100 102)" fill="#e67e22"/>
+                  <ellipse cx="104" cy="112" rx="5.5" ry="3.8" fill="#ffffff"/>
                 </g>
 
-                <!-- 勻稱帥氣的小黑狗身體 -->
-                <path d="M40 68 Q68 58 95 66 Q106 78 98 93 Q70 100 40 93 Q30 81 40 68 Z" fill="#18181b" stroke="#09090b" stroke-width="2.5"/>
-                <!-- 胸口一小撮可愛白毛 -->
-                <path d="M88 73 Q97 79 91 90 Q83 84 88 73 Z" fill="#f8fafc" opacity="0.92"/>
+                <!-- 圓滾滾金橘色柴犬身體 -->
+                <path d="M40 68 Q68 58 95 66 Q106 78 98 93 Q70 100 40 93 Q30 81 40 68 Z" fill="#e67e22" stroke="#9a3412" stroke-width="2.5"/>
+                <!-- 蓬鬆雪白柴犬胸毛與肚皮 -->
+                <path d="M52 93 Q75 97 95 91 Q101 80 93 71 Q82 78 72 86 Q60 90 52 93 Z" fill="#fffaf0"/>
 
                 <!-- 粉紅愛心小項圈＋金色小鈴鐺 -->
                 <path d="M77 59 Q91 71 85 85" stroke="#f472b6" stroke-width="5" fill="none" stroke-linecap="round"/>
                 <circle cx="88" cy="80" r="4.5" fill="#fde047" stroke="#b45309" stroke-width="1.5"/>
 
-                <!-- 尖尖立耳（遠側右耳） -->
-                <polygon points="94,30 104,7 111,31" fill="#09090b" stroke="#09090b" stroke-width="2" stroke-linejoin="round"/>
-                <polygon points="97,28 103,13 108,29" fill="#52525b"/>
+                <!-- 尖尖柴犬立耳（遠側右耳） -->
+                <polygon points="94,30 104,8 111,31" fill="#d97706" stroke="#9a3412" stroke-width="2" stroke-linejoin="round"/>
+                <polygon points="97,28 103,14 108,29" fill="#fed7aa"/>
 
-                <!-- 小黑狗圓潤臉龐與微尖吻部 -->
-                <circle cx="91" cy="44" r="22" fill="#18181b" stroke="#09090b" stroke-width="2.5"/>
-                <!-- 可愛微尖小嘴巴吻部 -->
-                <ellipse cx="109" cy="49" rx="13" ry="10" fill="#18181b" stroke="#09090b" stroke-width="2"/>
+                <!-- 柴犬圓潤大頭與白毛臉頰 -->
+                <circle cx="91" cy="44" r="22" fill="#e67e22" stroke="#9a3412" stroke-width="2.5"/>
+                <!-- 雪白微笑臉頰（裏白） -->
+                <path d="M73 48 Q84 42 96 44 Q109 42 119 48 Q117 61 103 63 Q84 64 73 48 Z" fill="#fffaf0"/>
+                <!-- 可愛微尖雪白小嘴巴吻部 -->
+                <ellipse cx="109" cy="49" rx="12" ry="9" fill="#fffaf0" stroke="#9a3412" stroke-width="2"/>
 
-                <!-- 尖尖立耳（近側左耳，超精神！） -->
-                <polygon points="75,32 82,6 93,29" fill="#18181b" stroke="#09090b" stroke-width="2.5" stroke-linejoin="round"/>
-                <polygon points="79,29 83,12 90,28" fill="#71717a"/>
+                <!-- 尖尖柴犬立耳（近側左耳） -->
+                <polygon points="75,32 82,7 93,29" fill="#e67e22" stroke="#9a3412" stroke-width="2.5" stroke-linejoin="round"/>
+                <polygon points="79,29 83,13 90,28" fill="#fed7aa"/>
 
-                <!-- 台灣黑狗經典「四眼」小黃眉點 -->
-                <ellipse cx="92" cy="33" rx="3.2" ry="1.8" transform="rotate(-12 92 33)" fill="#fbbf24"/>
-                <ellipse cx="106" cy="33" rx="3" ry="1.7" transform="rotate(12 106 33)" fill="#fbbf24"/>
+                <!-- 柴犬經典白眉點（豆豆眉） -->
+                <ellipse cx="92" cy="33" rx="3.3" ry="1.9" transform="rotate(-12 92 33)" fill="#fffaf0"/>
+                <ellipse cx="106" cy="33" rx="3.1" ry="1.8" transform="rotate(12 106 33)" fill="#fffaf0"/>
 
                 <!-- 水汪汪大眼睛（雙層高光超有靈氣） -->
-                <circle cx="93" cy="41" r="4.5" fill="#ffffff"/>
-                <circle cx="94" cy="41" r="3.1" fill="#09090b"/>
-                <circle cx="92.8" cy="39.5" r="1.4" fill="#ffffff"/>
+                <circle cx="93" cy="41" r="4.4" fill="#1e1b18"/>
+                <circle cx="92" cy="39.6" r="1.6" fill="#ffffff"/>
+                <circle cx="94.5" cy="42" r="0.8" fill="#ffffff"/>
 
-                <circle cx="107" cy="41" r="4.2" fill="#ffffff"/>
-                <circle cx="108" cy="41" r="2.9" fill="#09090b"/>
-                <circle cx="106.8" cy="39.5" r="1.3" fill="#ffffff"/>
+                <circle cx="107" cy="41" r="4.1" fill="#1e1b18"/>
+                <circle cx="106" cy="39.6" r="1.5" fill="#ffffff"/>
+                <circle cx="108.3" cy="42" r="0.8" fill="#ffffff"/>
 
                 <!-- 害羞粉紅小腮紅 -->
-                <ellipse cx="86" cy="49" rx="4" ry="2.2" fill="#fb7185" opacity="0.65"/>
+                <ellipse cx="85" cy="50" rx="4.2" ry="2.3" fill="#fb7185" opacity="0.65"/>
 
                 <!-- 濕潤反光黑鼻頭與開心吐小舌頭 -->
-                <ellipse cx="118" cy="47" rx="4.2" ry="3" fill="#09090b"/>
+                <ellipse cx="118" cy="47" rx="4.2" ry="3" fill="#1e1b18"/>
                 <ellipse cx="117" cy="46" rx="1.5" ry="0.8" fill="#ffffff" opacity="0.85"/>
-                <path d="M104 53 Q111 58 117 53" stroke="#f8fafc" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+                <path d="M104 53 Q111 58 117 53" stroke="#78350f" stroke-width="1.8" fill="none" stroke-linecap="round"/>
                 <path d="M109 55 Q112 62 115 55 Z" fill="#fb7185"/>
               </svg>
             </div>
           </div>
         </div>
 
-        <!-- 小黑狗溫暖對話框（緊接在沙灘正下方，一目了然！） -->
+        <!-- BooBoo 溫暖對話框 -->
         <div class="p-3.5 sm:px-5 sm:pb-4">
           <div id="puppy-speech-box" class="bg-white/15 border border-white/25 rounded-2xl p-3.5 text-sm sm:text-base font-bold text-white leading-relaxed min-h-[4.2rem] flex items-center">
-            「怡萱，不管今天發生什麼事，在狗狗眼裡妳永遠是全世界最善良、最棒的主人。累了就來海邊吹吹海風、看我跑一跑吧！☀️🌊」
+            「怡萱，不管今天發生什麼事，在 BooBoo 眼裡妳永遠是全世界最善良、最棒的主人。累了就來海邊吹吹海風、看我跑一跑吧！☀️🌊」
           </div>
         </div>
       </div>
@@ -285,8 +282,8 @@
       <!-- 內耗碎紙機 / 安全對話樹洞 -->
       <div class="glass-card rounded-3xl p-4 sm:p-5 space-y-3">
         <div>
-          <h2 class="text-sm sm:text-base font-black text-amber-200">🗑️ 小狗內耗碎紙機（完全私密・不留壓力）</h2>
-          <p class="text-xs text-indigo-200/80 mt-0.5">把讓妳委屈、焦慮的念頭寫在這裡，可以讓小狗一口吃掉銷毀，或聽聽小狗怎麼抱抱妳。</p>
+          <h2 class="text-sm sm:text-base font-black text-amber-200">🗑️ BooBoo 內耗碎紙機（完全私密・不留壓力）</h2>
+          <p class="text-xs text-indigo-200/80 mt-0.5">把讓妳委屈、焦慮的念頭寫在這裡，可以讓 BooBoo 一口吃掉銷毀，或聽聽 BooBoo 怎麼抱抱妳。</p>
         </div>
 
         <div id="shredder-paper-wrap" class="relative">
@@ -295,14 +292,14 @@
 
         <div class="flex flex-wrap gap-2.5">
           <button onclick="shredWorry()" class="btn-soft flex-1 bg-gradient-to-r from-indigo-500 to-purple-600 hover:opacity-95 text-white font-black text-xs sm:text-sm py-3 px-4 rounded-2xl flex items-center justify-center gap-1.5 shadow">
-            <span>✨</span><span>交給小狗一口吃掉銷毀</span>
+            <span>✨</span><span>交給 BooBoo 一口吃掉銷毀</span>
           </button>
           <button onclick="comfortWorry()" class="btn-soft flex-1 bg-gradient-to-r from-pink-500 to-rose-500 hover:opacity-95 text-white font-black text-xs sm:text-sm py-3 px-4 rounded-2xl flex items-center justify-center gap-1.5 shadow">
-            <span>💌</span><span>聽小狗溫柔回應我</span>
+            <span>💌</span><span>聽 BooBoo 溫柔回應我</span>
           </button>
         </div>
 
-        <!-- 小狗針對輸入內容的專屬溫柔回應卡片 -->
+        <!-- BooBoo 針對輸入內容的專屬溫柔回應卡片 -->
         <div id="worry-reply-card" class="hidden bg-pink-500/20 border border-pink-300/40 rounded-2xl p-3.5 text-xs sm:text-sm text-pink-100 leading-relaxed animate-pop">
         </div>
       </div>
@@ -321,21 +318,17 @@
         <!-- 頂部星光夜空與月亮 -->
         <div class="relative z-10 p-4 flex items-center justify-between pointer-events-none">
           <div class="bg-white/10 backdrop-blur-sm px-3 py-1 rounded-full border border-white/20 text-[11px] font-bold text-pink-200">
-            ✨ 點擊燈海任何位置，讓滿滿鼓勵從底下升起來！
+            ✨ 輕觸燈海任何位置，就會升起一句溫暖鼓勵！
           </div>
           <div class="text-2xl sm:text-3xl opacity-85">🌙</div>
         </div>
 
-        <!-- 飄浮溫暖鼓勵氣泡層（從底下燈海源源不絕往上升！） -->
-        <div id="floating-messages-layer" class="absolute inset-0 pointer-events-none z-20 overflow-hidden">
-          <!-- 點擊時動態從底下燈海升起韓文＋中文溫暖鼓勵卡片 -->
-        </div>
+        <!-- 飄浮溫暖鼓勵氣泡層 -->
+        <div id="floating-messages-layer" class="absolute inset-0 pointer-events-none z-20 overflow-hidden"></div>
 
         <!-- 底部一片璀璨的韓系應援燈海矩陣 -->
         <div class="relative z-10 pt-10 pb-5 px-3 bg-gradient-to-t from-black/75 via-indigo-950/55 to-transparent">
-          <div id="lightstick-ocean-grid" class="grid grid-cols-7 sm:grid-cols-9 gap-2 sm:gap-3 justify-items-center">
-            <!-- 由 JS 動態生成數十盞不同應援色的發光手燈 -->
-          </div>
+          <div id="lightstick-ocean-grid" class="grid grid-cols-7 sm:grid-cols-9 gap-2 sm:gap-3 justify-items-center"></div>
         </div>
       </div>
 
@@ -357,12 +350,11 @@
       <!-- 翻轉卡片主舞台 -->
       <div onclick="nextReframeCard()" class="glass-card rounded-3xl p-6 sm:p-8 min-h-[290px] flex flex-col items-center justify-between text-center cursor-pointer shadow-xl border-2 border-pink-300/30 hover:border-pink-300/60 transition">
         <div class="w-full flex items-center justify-between text-xs font-bold text-indigo-200/80">
-          <span id="reframe-counter">第 1 / 16 張溫柔小卡</span>
+          <span id="reframe-counter">第 1 / 12 張溫柔小卡</span>
           <span class="bg-white/10 px-2.5 py-0.5 rounded-full">點擊卡片換下一張 ↻</span>
         </div>
 
         <div id="reframe-content" class="my-auto py-4 space-y-4 animate-pop">
-          <!-- 內耗原句 -->
           <div class="bg-indigo-950/60 border border-indigo-400/25 rounded-2xl px-4 py-3">
             <div class="text-[11px] font-bold text-indigo-300/80 mb-1">💭 當腦袋出現這個念頭時⋯⋯</div>
             <div id="reframe-thought" class="text-sm sm:text-base font-bold text-indigo-100 leading-relaxed"></div>
@@ -370,7 +362,6 @@
 
           <div class="text-xl">⬇️ ✨ ⬇️</div>
 
-          <!-- 溫柔事實翻譯 -->
           <div class="bg-gradient-to-r from-pink-500/25 to-purple-500/25 border border-pink-300/40 rounded-2xl px-4 py-4">
             <div class="text-[11px] font-black text-pink-200 mb-1">💖 其實溫柔的事實是：</div>
             <div id="reframe-truth" class="text-sm sm:text-base font-black text-white leading-relaxed"></div>
@@ -386,28 +377,27 @@
   </main>
 
   <script>
-    // ==================== 1. 療癒語錄庫（小黑狗互動、應援燈海、溫柔翻譯機） ====================
+    // ==================== 1. 療癒語錄庫（柴犬 BooBoo 互動、應援燈海、溫柔翻譯機） ====================
     const PUPPY_QUOTES = [
-      '「汪！怡萱摸摸頭的時候，小黑狗覺得自己是全宇宙最幸福的狗狗 🐕‍🦺💖」',
-      '「不用急著變好，也不用勉強自己一直笑，累了就靠在我身邊休息一下吧 ✨」',
+      '「汪！怡萱摸摸頭的時候，BooBoo 覺得自己是全宇宙最幸福的柴柴 🐕💖」',
+      '「不用急著變好，也不用勉強自己一直笑，累了就靠在 BooBoo 蓬鬆的背上休息一下吧 ✨」',
       '「妳已經很體貼、很善良了，今天把『照顧好自己』排在第一順位好嗎？🐾」',
       '「괜찮아（沒關係的），就算今天什麼事都沒完成，怡萱依然值得被好好愛著 🌙」',
-      '「小黑狗豎起尖尖耳朵幫妳把壞心情都聽走囉，接下來只要輕鬆深呼吸就好 🌿」',
-      '「在狗狗眼裡，願意努力撐過每一天的怡萱，已經超級了不起了 🏆」',
-      '「別再去猜別人怎麼想啦！現在這一刻，只有微風、星光還有陪著妳的我 🌟」',
-      '「搖尾巴～只要看到怡萱放鬆下來，小黑狗就開心到想在草地上轉圈圈啦 💕」'
+      '「BooBoo 豎起尖尖小柴耳幫妳把壞心情都聽走囉，接下來只要輕鬆深呼吸就好 🌿」',
+      '「在 BooBoo 眼裡，願意努力撐過每一天的怡萱，已經超級了不起了 🏆」',
+      '「別再去猜別人怎麼想啦！現在這一刻，只有海風、陽光還有陪著妳的 BooBoo 🌟」',
+      '「捲尾巴搖呀搖～只要看到怡萱放鬆下來，BooBoo 就開心到想在沙灘上轉圈圈啦 💕」'
     ];
 
-    // 星光應援燈海飄浮語錄（36 句韓文療癒詞 + 溫柔中文）
     const CHEER_MESSAGES = [
       { kr: '괜찮아, 다 잘 될 거야', zh: '沒關係的，一切都會慢慢好起來 ✨', color: 'from-pink-500/90 to-rose-500/90', glow: '#f472b6' },
       { kr: '오늘도 정말 수고했어', zh: '怡萱，今天也真的辛苦妳了 🌙', color: 'from-purple-500/90 to-indigo-500/90', glow: '#c084fc' },
       { kr: '넌 충분히 잘하고 있어', zh: '妳已經做得夠好了，不用再苛責自己 💖', color: 'from-sky-500/90 to-teal-500/90', glow: '#38bdf8' },
-      { kr: '네가 웃으면 나도 행복해', zh: '只要怡萱能輕鬆地笑，就是最棒的事 🐕‍🦺', color: 'from-amber-500/90 to-orange-500/90', glow: '#fbbf24' },
+      { kr: '네가 웃으면 나도 행복해', zh: '只要怡萱能輕鬆地笑，就是 BooBoo 最開心的事 🐕', color: 'from-amber-500/90 to-orange-500/90', glow: '#fbbf24' },
       { kr: '잠시 쉬어가도 괜찮아', zh: '暫時停下來休息也沒關係，這不是落後 🌿', color: 'from-emerald-500/90 to-teal-500/90', glow: '#34d399' },
       { kr: '넌 소중한 사람이야', zh: '妳是一個非常溫柔又珍貴的人 🌟', color: 'from-fuchsia-500/90 to-pink-500/90', glow: '#e879f9' },
       { kr: '남 눈치 보지 마, 네가 제일 중요해', zh: '別看別人的臉色了，妳的感受才是最重要的 💫', color: 'from-violet-500/90 to-purple-600/90', glow: '#a78bfa' },
-      { kr: '혼자가 아니야, 내가 옆에 있을게', zh: '妳不是一個人，我們都會一直陪著妳 🤝', color: 'from-rose-500/90 to-pink-600/90', glow: '#fb7185' },
+      { kr: '혼자가 아니야, 내가 옆에 있을게', zh: '妳不是一個人，BooBoo 跟朋友都會一直陪著妳 🤝', color: 'from-rose-500/90 to-pink-600/90', glow: '#fb7185' },
       { kr: '완벽하지 않아도 사랑받을 자격이 있어', zh: '就算不完美，妳也完全值得被好好愛著 🌷', color: 'from-pink-500/90 to-purple-500/90', glow: '#f472b6' },
       { kr: '오늘 하루 버텨낸 것만으로도 대단해', zh: '光是撐過今天這一天，妳就已經超級了不起了 🏆', color: 'from-indigo-500/90 to-sky-500/90', glow: '#818cf8' },
       { kr: '네 마음부터 먼저 안아줘', zh: '在照顧別人之前，先溫柔地抱抱妳自己吧 🫂', color: 'from-amber-500/90 to-pink-500/90', glow: '#fbbf24' },
@@ -416,7 +406,7 @@
       { kr: '넌 이미 누군가에게 큰 위로야', zh: '妳的善良與存在，本身就是很多人心裡的溫暖 ☀️', color: 'from-orange-500/90 to-amber-500/90', glow: '#fb923c' },
       { kr: '생각이 너무 많을 땐 잠깐 꺼두자', zh: '腦袋太吵的時候，就按下暫停鍵讓心放空一下吧 🔋', color: 'from-violet-500/90 to-indigo-500/90', glow: '#a78bfa' },
       { kr: '네 편은 항상 여기 있어', zh: '不管發生什麼事，永遠都有站在妳這邊的人 🚩', color: 'from-rose-500/90 to-red-500/90', glow: '#fb7185' },
-      { kr: '작은 행복도 충분히 소중해', zh: '喝一杯喜歡的飲料、摸摸小黑狗，就是很棒的一天 🧋', color: 'from-pink-400/90 to-rose-500/90', glow: '#f472b6' },
+      { kr: '작은 행복도 충분히 소중해', zh: '喝一杯喜歡的飲料、摸摸 BooBoo，就是很棒的一天 🧋', color: 'from-pink-400/90 to-rose-500/90', glow: '#f472b6' },
       { kr: '스스로에게 너무 엄격하지 마', zh: '對別人都那麼寬容的妳，也請對自己寬容一點點 🤍', color: 'from-purple-400/90 to-fuchsia-500/90', glow: '#e879f9' },
       { kr: '비가 온 뒤에 무지개가 뜨잖아', zh: '烏雲總會散去的，雨過天晴後一定會有彩虹 🌈', color: 'from-sky-400/90 to-indigo-500/90', glow: '#38bdf8' },
       { kr: '너는 있는 그대로도 빛나', zh: '不用變成誰的樣子，怡萱原本的樣子就在發光 ✨', color: 'from-yellow-500/90 to-amber-500/90', glow: '#fde047' },
@@ -439,45 +429,44 @@
     ];
 
     const CALL_SPOT_QUOTES = [
-      '「汪汪！聽到怡萱叫我，小黑狗立刻踏著浪花飛奔過來陪妳啦！🐾💦」',
-      '「踏踏踏～不管妳在沙灘哪個角落，我都會第一時間跑到妳身邊！」',
-      '「搖尾巴報到！怡萱想曬曬暖陽還是吹吹海風，我都陪妳 ☀️🐕‍🦺」',
-      '「咻——小黑狗極速抵達！隨時準備好接住妳的所有小情緒 💖」',
-      '「汪！只要妳需要陪伴，我永遠都在妳一轉身就看得到的地方 ✨」'
+      '「汪汪！聽到怡萱叫 BooBoo，我立刻踏著浪花飛奔過來陪妳啦！🐾💦」',
+      '「踏踏踏～不管妳在沙灘哪個角落，BooBoo 都會第一時間跑到妳身邊！」',
+      '「搖捲尾巴報到！怡萱想曬曬暖陽還是吹吹海風，BooBoo 都陪妳 ☀️🐕」',
+      '「咻——BooBoo 極速抵達！隨時準備好接住妳的所有小情緒 💖」',
+      '「汪！只要妳需要陪伴，BooBoo 永遠都在妳一轉身就看得到的地方 ✨」'
     ];
 
     const TREAT_QUOTES = [
-      '「卡滋卡滋～好好吃！謝謝怡萱！小黑狗把妳今天的煩惱也一起吃光光囉 🦴❤️」',
-      '「幸福轉圈圈！吃到肉乾的小黑狗決定把雙倍的好運氣都分給怡萱 ✨」',
-      '「嗚哇～超美味！有妳在身邊的每一天，都是小黑狗最開心的一天 🐕‍🦺💕」',
-      '「嚼嚼嚼～能量補滿！今天不准再苛責自己囉，這是小黑狗跟妳的約定 🐾」',
-      '「尾巴搖成螺旋槳！謝謝最溫柔的怡萱，今晚一定要睡個甜甜的好覺喔 🌙」'
+      '「卡滋卡滋～好好吃！謝謝怡萱！BooBoo 把妳今天的煩惱也一起吃光光囉 🦴❤️」',
+      '「幸福轉圈圈！吃到肉乾的 BooBoo 決定把雙倍的好運氣都分給怡萱 ✨」',
+      '「嗚哇～超美味！有妳在身邊的每一天，都是 BooBoo 最開心的一天 🐕💕」',
+      '「嚼嚼嚼～能量補滿！今天不准再苛責自己囉，這是 BooBoo 跟妳的約定 🐾」',
+      '「捲尾巴搖成螺旋槳！謝謝最溫柔的怡萱，今晚一定要睡個甜甜的好覺喔 🌙」'
     ];
 
     const QUICK_MOOD_REPLIES = {
       overthinking: [
-        '「腦袋現在像轉個不停的小風扇對吧？沒關係，我們先不急著想出答案。閉上眼睛跟著狗狗慢慢吸氣 4 秒、吐氣 6 秒，把思緒暫時交給星空保管吧。」',
-        '「那些反覆重播的小劇場，其實別人都已經翻篇了。現在把腦袋裡的音量鍵調小聲一點，小黑狗在草地上陪妳放空五分鐘 🌿」',
-        '「想太多是因為妳太認真對待生活了，但現在已經到休息時間囉！先不想明天、也不想剛才，只感受微風就好 ✨」'
+        '「腦袋現在像轉個不停的小風扇對吧？沒關係，我們先不急著想出答案。閉上眼睛跟著 BooBoo 慢慢吸氣 4 秒、吐氣 6 秒，把思緒暫時交給海風吧。」',
+        '「那些反覆重播的小劇場，其實別人都已經翻篇了。現在把腦袋裡的音量鍵調小聲一點，BooBoo 在沙灘上陪妳放空五分鐘 🌊」',
+        '「想太多是因為妳太認真對待生活了，但現在已經到休息時間囉！先不想明天、也不想剛才，只感受陽光就好 ✨」'
       ],
       others: [
         '「怡萱，每個人都有自己的情緒課題，別人皺眉或沉默，90% 都跟妳沒有關係。妳已經很體貼、很善良了，不用再委屈自己去討好每一個人囉。」',
         '「妳不是為了滿足所有人的期待才來到世界上的。真正珍惜妳的人，不會因為妳偶爾沒有配合就討厭妳，放心做自己吧 💖」',
-        '「別再拿別人的反應來懲罰自己啦！在這個小屋裡，妳不需要看任何人的臉色，妳的感受才是第一順位 🐕‍🦺」'
+        '「別再拿別人的反應來懲罰自己啦！在這個小屋裡，妳不需要看任何人的臉色，妳的感受才是第一順位 🐕」'
       ],
       notgood: [
         '「有時候只是心靈感冒了、能量暫時變低，並不是妳不夠好。就像偶像在台上偶爾也會累一樣，允許自己現在沒有力氣，也是一種勇敢喔。」',
-        '「妳對別人都那麼寬容，為什麼對自己這麼嚴格呢？在狗狗眼裡，願意努力又這麼善良的怡萱，已經滿分了 🌟」',
-        '「就算今天進度是零也沒關係，存在本身就值得被溫柔對待。不要再懷疑自己了，小黑狗永遠站在妳這邊！」'
+        '「妳對別人都那麼寬容，為什麼對自己這麼嚴格呢？在 BooBoo 眼裡，願意努力又這麼善良的怡萱，已經滿分了 🌟」',
+        '「就算今天進度是零也沒關係，存在本身就值得被溫柔對待。不要再懷疑自己了，BooBoo 永遠站在妳這邊！」'
       ],
       tired: [
-        '「辛苦了，怡萱（수고했어）！今天就合法宣告『能量下班』吧！去喝一口溫水、抱抱毛小孩、聽一首喜歡的歌，什麼都不用擔心。」',
+        '「辛苦了，怡萱（수고했어）！今天就合法宣告『能量下班』吧！去喝一口溫水、抱抱 BooBoo、聽一首喜歡的歌，什麼都不用擔心。」',
         '「電量剩 1% 的時候，唯一要做的事就是插上充電器躺平！把所有待辦事項都推到明天，今晚好好寵愛自己 🛌✨」',
-        '「累了就靠在小黑狗軟綿綿的背上吹吹海風吧，今天不努力也沒關係，安安靜靜待著就很好了 🌊」'
+        '「累了就靠在 BooBoo 軟綿綿的背上吹吹海風吧，今天不努力也沒關係，安安靜靜待著就很好了 🌊」'
       ]
     };
 
-    // 溫柔事實翻譯機卡片庫（12 張反內耗與高敏感轉念小卡）
     const REFRAME_CARDS = [
       {
         thought: '「我拒絕別人的請求，是不是很自私、會被討厭？」',
@@ -505,7 +494,7 @@
       },
       {
         thought: '「如果我沒有做到完美，別人一定會對我很失望。」',
-        truth: '「妳不需要靠『滿分表現』來換取被愛的資格。就算不完美、偶爾出錯，怡萱依然是值得被珍惜的人。」'
+        truth: '「妳不需要靠『滿分表現』來換取被愛的資格。就算不完美、偶爾出錯，怡萱依然依然值得被珍惜。」'
       },
       {
         thought: '「氣氛突然安靜下來了，是不是我應該趕快找話題炒熱氣氛？」',
@@ -585,7 +574,7 @@
       }
     }
 
-    // ==================== 4. 立耳小黑狗草地自由奔跑與互動 ====================
+    // ==================== 4. 柴犬 BooBoo 海邊沙灘自由奔跑與互動 ====================
     let dogState = {
       x: 50,
       y: 72,
@@ -625,7 +614,6 @@
       const clickX = ((event.clientX - rect.left) / rect.width) * 100;
       const clickY = ((event.clientY - rect.top) / rect.height) * 100;
 
-      // 整個橫向（6% ~ 94%）都可以點擊叫小黑狗跑過去
       dogState.targetX = Math.max(6, Math.min(94, clickX));
       dogState.targetY = Math.max(58, Math.min(86, clickY));
       dogState.fastMode = true;
@@ -655,7 +643,6 @@
           } else {
             dogState.fastMode = false;
             if (Math.random() < 0.02) {
-              // 在整個橫向（8% ~ 92%）大範圍自由奔跑
               dogState.targetX = 8 + Math.random() * 84;
               dogState.targetY = 60 + Math.random() * 24;
             }
@@ -670,91 +657,138 @@
       dogAnimFrame = requestAnimationFrame(step);
     }
 
-    let lastSmartComfort = '';
-    function getSmartInstantComfort(text) {
+    // ==================== 4-2. BooBoo 動態暖心句庫組合引擎（免連網・200+種不重複安慰） ====================
+    const BOOBOO_OPENERS = [
+      'BooBoo 歪著尖耳朵聽完妳說的了，',
+      '汪！BooBoo 立刻跑過來把頭靠在怡萱膝蓋上，',
+      'BooBoo 用白白的小爪子輕輕拍拍妳的手背，',
+      '搖搖捲尾巴～BooBoo 已經把妳的心事都收進大口袋裡囉，',
+      '聽完怡萱寫的這些，BooBoo 想給妳一個毛茸茸的大抱抱：'
+    ];
+
+    const BOOBOO_CLOSERS = [
+      '괜찮아（沒關係的），今晚先不跟自己較勁了好嗎？🐕💖',
+      '有 BooBoo 在沙灘上陪著妳，什麼都不用怕 ✨',
+      '수고했어（辛苦了），現在只要輕鬆深呼吸就好 🌊',
+      '在 BooBoo 心裡，善良的怡萱永遠值得被溫柔對待 🐾',
+      '把肩膀放輕鬆，剩下的交給海風和 BooBoo 吧 ☀️'
+    ];
+
+    const BOOBOO_SCENARIO_BANK = [
+      {
+        keys: ['別人', '討厭', '生氣', '眼光', '冷淡', '已讀', '嫌棄', '在乎', '臉色', '誤會'],
+        cores: [
+          '別人皺眉或回訊息慢有 90% 跟妳無關，妳已經很體貼了，不用把別人的情緒背在自己身上。',
+          '真正喜歡妳的人不會因為一點小事就討厭妳，別拿別人的臉色來懲罰這麼善良的自己。',
+          '妳不是為了滿足所有人的期待才存在的，今天先把別人的眼光關掉，只照顧好怡萱自己！',
+          '每個人都有忙著處理自己生活的時候，不代表他們不喜歡妳，放心做自己吧。'
+        ]
+      },
+      {
+        keys: ['錯話', '後悔', '尷尬', '表現', '丟臉', '笨', '蠢', '說錯', '做錯'],
+        cores: [
+          '剛剛那件事別人早就忘記啦！只有善良又認真的妳還在反覆重播，放過剛才的自己吧。',
+          'BooBoo 已經幫妳把那段尷尬記憶按刪除鍵囉！誰都會有卡住的時候，一點都不丟臉。',
+          '妳已經表現得很自然、很真誠了，不需要用放大鏡檢討自己的每一句話。'
+        ]
+      },
+      {
+        keys: ['累', '煩', '不想', '疲憊', '撐不住', '壓力', '崩潰', '好苦', '煩躁', '倦'],
+        cores: [
+          '今天電量耗盡就合法躺平吧，什麼待辦事項都推到明天，BooBoo 陪妳一起發呆！',
+          '妳已經撐過好多不容易的時刻了，現在覺得累很正常，去喝口溫水休息一下。',
+          '不需要隨時都保持滿格電力，允許自己暫停一下也是一種勇敢喔。'
+        ]
+      },
+      {
+        keys: ['沒用', '不夠好', '自信', '自卑', '比不上', '失敗', '做不到', '爛', '廢'],
+        cores: [
+          '在 BooBoo 眼裡，願意努力又這麼溫柔的怡萱已經滿分了！不用跟別人比，妳原本的樣子就很珍貴。',
+          '一次卡關不代表妳不夠好，只是現在能量比較低而已，等充飽電我們再慢慢走。',
+          '妳對別人都那麼寬容，今晚也請對自己寬容一點點，妳其實比想像中還要棒！'
+        ]
+      },
+      {
+        keys: ['睡', '失眠', '睡不著', '熬夜', '做夢', '半夜', '晚安'],
+        cores: [
+          '現在把腦袋裡的開關關掉，把所有明天的煩惱都交給 BooBoo 幫妳看門，安心閉上眼睛吧。',
+          '睡不著也沒關係，就閉著眼睛聽聽海浪聲，讓身體安靜地躺著休息就好。',
+          '今晚不准再想東想西囉，BooBoo 守在床邊陪妳一起進入甜甜的夢鄉 💤'
+        ]
+      },
+      {
+        keys: ['孤單', '一個人', '沒人懂', '委屈', '想哭', '難過', '眼淚', '心酸'],
+        cores: [
+          '想哭的時候哭出來也沒關係，眼淚會把心裡的委屈帶走，妳從來不是孤單一個人。',
+          '雖然有時候覺得沒人懂，但 BooBoo 和關心妳的朋友一直都在這裡接住妳。',
+          '委屈的時候不用硬裝堅強，靠在 BooBoo 軟綿綿的背上休息一會兒吧 🫂'
+        ]
+      },
+      {
+        keys: ['工作', '上班', '老闆', '同事', '報告', '課業', '考試', '加班', '忙'],
+        cores: [
+          '下班下課後就把那些煩人的事情留在門外吧！現在的時間只屬於怡萱和 BooBoo。',
+          '妳已經盡力把能做的做好了，剩下的結果就順其自然，別再為難自己啦。',
+          '辛苦完成這麼多事了，今天一定要給自己一點小獎勵才行！'
+        ]
+      },
+      {
+        keys: ['朋友', '家人', '吵架', '感情', '喜歡', '聊天', '訊息'],
+        cores: [
+          '在關係裡太替對方著想容易讓自己好累，記得把一半的溫柔留給最需要被疼愛的自己。',
+          '真心的感情不需要靠委屈自己來維持，先讓自己的心舒服一點最重要。',
+          '不管別人怎麼反應，妳的真心與善良都是非常珍貴的禮物。'
+        ]
+      },
+      {
+        keys: ['偶像', '追星', '演唱會', '聽歌', '開心', '好喝', '好吃', '小確幸'],
+        cores: [
+          '太棒了！多去看看讓妳眼睛發亮的人事物吧，這就是幫心靈充電最棒的魔法 ✨',
+          '看到怡萱遇到開心的事，BooBoo 也跟著在沙灘上轉圈圈啦！要多收集這樣的小確幸喔 💕'
+        ]
+      }
+    ];
+
+    const BOOBOO_GENERAL_CORES = [
+      '謝謝怡萱願意把心裡的重量分一點給 BooBoo，這並不是妳的錯，妳已經做得很好了。',
+      '就算不知道該怎麼整理這些情緒也沒關係，BooBoo 安靜地陪在妳身邊就夠了。',
+      '妳的善良與細膩是很棒的特質，只是偶爾會讓妳太累，今天先好好抱抱自己吧。',
+      '不用急著想出解決辦法，先讓心情慢慢降落，一切都會沒事的。'
+    ];
+
+    let lastGeneratedReply = '';
+    function generateRichBooBooReply(text) {
       if (!text) {
-        return '「就算不知道該怎麼說出口也沒關係，立耳小黑狗安靜地靠在妳身邊陪著妳。괜찮아，一切都會慢慢過去的 🐕‍🦺」';
+        const emptyReplies = [
+          '「就算不知道該怎麼說出口也沒關係，BooBoo 安靜地靠在妳身邊陪著妳。괜찮아，一切都會慢慢過去的 🐕💖」',
+          '「一個字都沒寫也沒關係喔！只要怡萱來到這裡，BooBoo 就會一直搖著捲尾巴陪妳吹海風 🌊✨」',
+          '「累到不想打字的時候，就讓 BooBoo 替妳把心裡的悶氣通通呼走吧！呼——全部吹散囉 🐾」'
+        ];
+        return pickNonRepeating(emptyReplies, lastGeneratedReply);
       }
-      const rules = [
-        {
-          keys: ['別人', '討厭', '生氣', '眼光', '冷淡', '已讀', '嫌棄', '在乎'],
-          replies: [
-            '「怡萱，別人皺眉或回得慢有 90% 跟妳無關。妳已經很體貼了，不用把別人的情緒背在自己身上，汪！💖」',
-            '「真正喜歡妳的人不會因為一點小事就討厭妳，別拿別人的臉色來懲罰這麼善良的自己喔 🐕‍🦺✨」',
-            '「妳不是為了滿足所有人的期待才存在的，今天先把別人的眼光關掉，只照顧好怡萱自己吧！」'
-          ]
-        },
-        {
-          keys: ['錯話', '後悔', '尷尬', '表現', '丟臉', '笨', '蠢'],
-          replies: [
-            '「剛剛那句話別人早就忘記啦！只有善良又認真的妳還在反覆重播。放過剛才的自己，妳已經很自然了 🌿」',
-            '「小黑狗用爪子幫妳把那段尷尬記憶按刪除鍵囉！誰都會有講話卡住的時候，一點都不丟臉 🐾」'
-          ]
-        },
-        {
-          keys: ['累', '煩', '不想', '疲憊', '睡', '撐不住', '壓力', '崩潰'],
-          replies: [
-            '「수고했어（辛苦了）！今天電量耗盡就合法躺平吧，什麼待辦事項都推到明天，小黑狗陪妳一起發呆 🌙」',
-            '「抱抱怡萱！妳已經撐過好多不容易的時刻了，現在覺得累很正常，去喝口溫水、閉眼休息一下吧 🫂」'
-          ]
-        },
-        {
-          keys: ['沒用', '不夠好', '自信', '自卑', '比不上', '失敗', '做不到'],
-          replies: [
-            '「在立耳小黑狗眼裡，願意努力又這麼溫柔的怡萱已經滿分了！不用跟別人比，妳原本的樣子就很珍貴 🌟」',
-            '「一次卡關不代表妳不夠好，只是現在能量比較低而已。等充飽電我們再慢慢走，小黑狗永遠挺妳！」'
-          ]
-        }
-      ];
 
-      for (const r of rules) {
-        if (r.keys.some(k => text.includes(k))) {
-          const picked = pickNonRepeating(r.replies, lastSmartComfort);
-          lastSmartComfort = picked;
-          return picked;
+      let matchedCores = null;
+      for (const group of BOOBOO_SCENARIO_BANK) {
+        if (group.keys.some(k => text.includes(k))) {
+          matchedCores = group.cores;
+          break;
         }
       }
+      const corePool = matchedCores || BOOBOO_GENERAL_CORES;
 
-      const generalReplies = [
-        '「謝謝怡萱願意把心裡的重量分一點給小黑狗。這並不是妳的錯，妳已經做得很好了，先深呼吸休息一下吧 💖」',
-        '「小黑狗豎起尖尖的耳朵把妳的心事都收好囉！괜찮아（沒關係的），不管發生什麼事我都會陪在妳身邊 🐕‍🦺✨」',
-        '「汪！妳對別人都那麼寬容，今晚也請對自己溫柔一點點好嗎？有我在這裡接住妳的所有小情緒 🌙」'
-      ];
-      const picked = pickNonRepeating(generalReplies, lastSmartComfort);
-      lastSmartComfort = picked;
-      return picked;
-    }
-
-    async function fetchShortPuppyAIResponse(userText) {
-      const apiKey = "";
-      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
-      const systemPrompt = "你是陪伴女生「怡萱」的立耳台灣小黑狗。怡萱容易自我懷疑、在乎別人眼光與內耗。請用繁體中文回覆她寫的心事，務必遵守：1. 語氣像溫暖貼心的小黑狗（可加汪或韓文괜찮아/수고했어）。2. 絕對不說教、不講大道理。3. 字數精簡溫暖，嚴格控制在 40 到 60 個中文字以內，用「」包起來。";
-
-      const payload = {
-        contents: [{ parts: [{ text: `怡萱寫下：${userText}` }] }],
-        systemInstruction: { parts: [{ text: systemPrompt }] }
-      };
-
-      const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), 3500);
-      try {
-        const response = await fetch(apiUrl, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload),
-          signal: controller.signal
-        });
-        clearTimeout(timeoutId);
-        if (!response.ok) return null;
-        const data = await response.json();
-        return data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || null;
-      } catch (err) {
-        clearTimeout(timeoutId);
-        return null;
+      let candidate = '';
+      for (let i = 0; i < 6; i++) {
+        const opener = BOOBOO_OPENERS[Math.floor(Math.random() * BOOBOO_OPENERS.length)];
+        const core = corePool[Math.floor(Math.random() * corePool.length)];
+        const closer = BOOBOO_CLOSERS[Math.floor(Math.random() * BOOBOO_CLOSERS.length)];
+        candidate = `「${opener}${core}${closer}」`;
+        if (candidate !== lastGeneratedReply) break;
       }
+      lastGeneratedReply = candidate;
+      return candidate;
     }
 
-    async function comfortWorry() {
+    function comfortWorry() {
       const input = document.getElementById('worry-input');
       const text = input.value.trim();
       playChime('soft');
@@ -763,20 +797,10 @@
       const replyCard = document.getElementById('worry-reply-card');
       scrollBackToPuppy();
 
-      // 0 秒瞬間給出專屬情境暖心回覆（完全不用乾等！）
-      const instantReply = getSmartInstantComfort(text);
-      setPuppySpeech(instantReply);
-      replyCard.innerHTML = `🐕‍🦺 ${instantReply}`;
+      const richReply = generateRichBooBooReply(text);
+      setPuppySpeech(richReply);
+      replyCard.innerHTML = `🐕 ${richReply}`;
       replyCard.classList.remove('hidden');
-
-      if (!text) return;
-
-      // 若在支援 AI 的環境中，背景快速補充更客製化的回覆（限時 3.5 秒內無縫更新）
-      const aiReply = await fetchShortPuppyAIResponse(text);
-      if (aiReply) {
-        setPuppySpeech(aiReply);
-        replyCard.innerHTML = `🐕‍🦺 ${aiReply}`;
-      }
     }
 
     function bouncePuppy() {
@@ -825,9 +849,9 @@
       }
 
       const shredQuotes = [
-        '「嚼嚼嚼⋯⋯小黑狗一口吞下去銷毀啦！那些讓妳內耗的念頭已經化成星光消失，怡萱可以放心深呼吸囉 🐕‍🦺💫」',
-        '「喀滋！壞心情紙條已經徹底消失在夜空裡囉，誰也看不到，接下來只要輕鬆待著就好 ✨」',
-        '「呼～幫妳把腦袋裡的雜音清光光啦！小黑狗搖尾巴陪妳，今晚什麼都不用再想囉 🌙🐾」'
+        '「嚼嚼嚼⋯⋯BooBoo 一口吞下去銷毀啦！那些讓妳內耗的念頭已經化成星光消失，怡萱可以放心深呼吸囉 🐕💫」',
+        '「喀滋！壞心情紙條已經徹底消失在海風裡囉，誰也看不到，接下來只要輕鬆待著就好 ✨」',
+        '「呼～幫妳把腦袋裡的雜音清光光啦！BooBoo 搖著捲尾巴陪妳，今晚什麼都不用再想囉 🌙🐾」'
       ];
       setPuppySpeech(pickNonRepeating(shredQuotes, lastPuppyText));
 
@@ -882,7 +906,6 @@
       bubble.style.left = `${clampedLeft}%`;
       bubble.style.top = `${clampedTop}%`;
       bubble.style.boxShadow = `0 0 22px ${msg.glow}`;
-      // 放慢飄升速度至 7.8 秒，讓怡萱可以清楚慢慢閱讀每一句話
       bubble.style.animation = 'floatUpWarm 7.8s ease-out forwards';
 
       bubble.innerHTML = `
@@ -899,7 +922,6 @@
       const rect = event.currentTarget.getBoundingClientRect();
       const xPct = ((event.clientX - rect.left) / rect.width) * 100;
 
-      // 自己按一下燈海才升起 1 句溫暖鼓勵，清楚不雜亂
       spawnFloatingMessage(xPct, 82);
 
       const sticks = document.querySelectorAll('.lightstick-item');
@@ -913,7 +935,6 @@
 
     function triggerWaveCheer() {
       playChime('wave');
-      // 按下特殊按鈕時，錯開左右位置依序慢速升起 5 句鼓勵，每句都看得清清楚楚
       const lanes = [30, 70, 50, 32, 68];
       lanes.forEach((posX, idx) => {
         setTimeout(() => {
